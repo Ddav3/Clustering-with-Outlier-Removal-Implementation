@@ -9,7 +9,7 @@ After several basic partitions are generated with K-means, they are mapped into 
 
 ## Requirements
 
-Python 3.10 or later. It is recommended to install the libraries in a virtual environment:
+Python 3.11 or later. It is recommended to install the libraries in a virtual environment:
 
 ```bash
 python3 -m venv .venv
